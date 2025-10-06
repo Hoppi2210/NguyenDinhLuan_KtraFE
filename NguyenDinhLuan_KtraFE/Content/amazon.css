@@ -1,0 +1,105 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+.logo img {
+    width: 100px;
+}
+.search-bar {
+    flex: 1;
+    display: flex;
+    margin: 0 20px;
+}
+.search-bar input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 3px 0 0 3px;
+}
+.search-bar button {
+    background: #febd69;
+    border: none;
+    padding: 0 15px;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+}
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+.thumbnails {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-left: 0;
+}
+.thumbnails img {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.thumbnails img:hover {
+    border-color: #f08804;
+}
+.main-image img {
+    width: 350px;
+    height: 450px;
+    object-fit: contain;
+}
+.info {
+    max-width: 350px;
+    position: absolute;
+    right: 40px;
+    top: 150px;
+    width: 350px;
+}
+.info h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.price {
+    font-size: 22px;
+    color: #B12704;
+    margin: 10px 0;
+}
+.size-options button {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    margin: 3px;
+    background: #fff;
+    cursor: pointer;
+}
+.size-options button.active {
+    border-color: #f08804;
+    background-color: #fff8e1;
+}
+.buy-buttons button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    margin: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+.add-to-cart {
+    background-color: #ffd814;
+}
+.buy-now {
+    background-color: #ffa41c;
+}
