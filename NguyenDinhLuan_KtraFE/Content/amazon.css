@@ -103,3 +103,6 @@
 .buy-now {
     background-color: #ffa41c;
 }
+.main-image img {
+    transition: opacity 0.3s ease;
+}
